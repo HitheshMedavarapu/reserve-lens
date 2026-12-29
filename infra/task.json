@@ -1,0 +1,15 @@
+{
+  "family": "reserve-lens",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": ["FARGATE"],
+  "cpu": "512",
+  "memory": "1024",
+  "executionRoleArn": "EXECUTION_ROLE_ARN",
+  "containerDefinitions": [{
+    "name": "dashboard",
+    "image": "ECR_IMAGE_URI",
+    "essential": true,
+    "portMappings": [{"containerPort": 8000, "protocol": "tcp"}],
+    "secrets": [{"name": "DATABASE_URL", "valueFrom": "DATABASE_SECRET_ARN"}]
+  }]
+}

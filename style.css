@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #0a1017;
+  color: #a4b5c6;
+  font: 14px/1.55 system-ui;
+  font-variant-numeric: tabular-nums;
+}
+main {
+  width: min(1100px, 92%);
+  margin: 24px auto 60px;
+}
+header,
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main > header {
+  border-bottom: 1px solid #25313b;
+  padding-bottom: 20px;
+  margin-bottom: 32px;
+}
+strong {
+  display: block;
+  color: #eef6ff;
+  font-size: 18px;
+}
+main > header strong {
+  font-size: 22px;
+}
+b,
+small {
+  color: #5de8c6;
+}
+small {
+  letter-spacing: 1.6px;
+  font-weight: 600;
+}
+button {
+  background: transparent;
+  color: inherit;
+  border: 0;
+  border-radius: 7px;
+  padding: 9px 13px;
+  cursor: pointer;
+}
+button[aria-pressed="true"] {
+  background: #233940;
+  color: #72f1ce;
+}
+h1,
+h2 {
+  margin: 5px 0;
+  color: white;
+  letter-spacing: -1px;
+  font-size: 32px;
+}
+h1 {
+  font-size: 38px;
+}
+em {
+  vertical-align: middle;
+  letter-spacing: 0;
+  font: 14px system-ui;
+  color: #ffc782;
+  background: #402f21;
+  border-radius: 20px;
+  padding: 5px 12px;
+}
+section {
+  display: flex;
+  gap: 16px;
+  margin: 18px 0;
+}
+article {
+  background: #121c26;
+  border: 1px solid #243342;
+  border-radius: 16px;
+  padding: 22px;
+  flex: 1;
+  min-width: 0;
+}
+.split article:first-child {
+  flex: 2;
+}
+article header {
+  margin-bottom: 12px;
+}
+svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+  margin: 12px 0;
+}
+p {
+  font-size: 17px;
+  color: #e1ebf5;
+}
+label {
+  display: block;
+  margin: 16px 0;
+}
+input {
+  width: 100%;
+  accent-color: #58debd;
+  display: block;
+  margin: 14px 0;
+}
+.warn,
+[role="alert"] {
+  color: #ffaf88;
+}
+footer {
+  font-size: 13px;
+}
+@media (max-width: 850px) {
+  section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .split {
+    display: block;
+  }
+  .split article {
+    margin-bottom: 16px;
+  }
+  article {
+    padding: 14px;
+  }
+  h2 {
+    font-size: 24px;
+  }
+}
+@media (max-width: 570px) {
+  section:last-of-type {
+    display: block;
+  }
+  article {
+    margin-bottom: 8px;
+  }
+  main > header strong,
+  strong {
+    font-size: 16px;
+  }
+  button {
+    padding: 8px;
+  }
+  h1 {
+    font-size: 30px;
+  }
+}
